@@ -1,0 +1,15 @@
+{
+  "name": "Controle de Estoque Queijaria",
+  "short_name": "Estoque Queijo",
+  "start_url": "./Entrada_Saida.html",
+  "display": "standalone",
+  "background_color": "#fff0e1",
+  "theme_color": "#b50000",
+  "icons": [
+    {
+      "src": "../PHP/LAYOUT/queijo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
